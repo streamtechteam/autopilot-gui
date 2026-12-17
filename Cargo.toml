@@ -1,0 +1,19 @@
+[package]
+name = "autopilot-gui"
+description = "egui-based GUI for AutoPilot-rs"
+edition = "2024"
+license = "GPL-3.0-or-later"
+version = "0.1.0"
+repository = "https://github.com/streamtechteam/autopilot-gui"
+authors = ["Taha"]
+
+[lib]
+name = "autopilot_gui"
+
+[[bin]]
+name = "autopilot-gui"
+path = "src/main.rs"
+
+[dependencies]
+egui = "0.33.3"
+eframe = "0.33.3"
